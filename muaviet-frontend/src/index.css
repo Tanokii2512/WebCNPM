@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --font-baloo: 'Baloo 2', cursive, sans-serif;
+  --font-vietnam: 'Be Vietnam Pro', sans-serif;
+
+  --color-brand-orange: #FF9011;
+  --color-brand-orange-hover: #E07A00;
+  --color-brand-orange-light: #FFF4E5;
+  --color-brand-brown: #AA6423;
+  --color-brand-brown-dark: #6E3B0F;
+  --color-brand-brown-light: #F7EFE5;
+  --color-brand-green: #516537;
+  --color-brand-green-dark: #374623;
+  --color-brand-green-light: #EDF3E8;
+  --color-brand-cream: #FAF5ED;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-dark: #241810;
+  --color-brand-muted: #726257;
+  --color-brand-border: #EADBCC;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background-color: #FAF5ED;
+    color: #241810;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Baloo 2', cursive, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Mùa Việt Editorial Surfaces & Cards */
+  .mv-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EADBCC;
+    border-radius: 1rem;
+    box-shadow: 0 4px 18px -2px rgba(110, 59, 15, 0.06);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .mv-card:hover {
+    transform: translateY(-4px);
+    border-color: #FF9011;
+    box-shadow: 0 12px 28px -4px rgba(110, 59, 15, 0.12);
+  }
+
+  .mv-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+  }
+
+  .mv-badge-orange {
+    background-color: #FFF4E5;
+    color: #E07A00;
+    border: 1px solid rgba(255, 144, 17, 0.3);
+  }
+
+  .mv-badge-green {
+    background-color: #EDF3E8;
+    color: #516537;
+    border: 1px solid rgba(81, 101, 55, 0.3);
+  }
+
+  .mv-badge-brown {
+    background-color: #F7EFE5;
+    color: #AA6423;
+    border: 1px solid rgba(170, 100, 35, 0.3);
+  }
+
+  /* Primary Button (50% Cam) */
+  .mv-btn-primary {
+    background-color: #FF9011;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-family: 'Baloo 2', cursive, sans-serif;
+    letter-spacing: 0.02em;
+    border-radius: 0.875rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 14px 0 rgba(255, 144, 17, 0.35);
+  }
+
+  .mv-btn-primary:hover {
+    background-color: #E07A00;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 rgba(255, 144, 17, 0.45);
+  }
+
+  .mv-btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px 0 rgba(255, 144, 17, 0.25);
+  }
+
+  /* Secondary Button (30% Nâu) */
+  .mv-btn-secondary {
+    background-color: #FFFFFF;
+    color: #AA6423;
+    border: 1.5px solid #AA6423;
+    font-weight: 700;
+    font-family: 'Baloo 2', cursive, sans-serif;
+    border-radius: 0.875rem;
+    transition: all 0.2s ease;
+  }
+
+  .mv-btn-secondary:hover {
+    background-color: #F7EFE5;
+    color: #6E3B0F;
+    border-color: #6E3B0F;
+    transform: translateY(-2px);
+  }
+
+  /* Accent Button (20% Xanh) */
+  .mv-btn-accent {
+    background-color: #516537;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-family: 'Baloo 2', cursive, sans-serif;
+    border-radius: 0.875rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 14px 0 rgba(81, 101, 55, 0.3);
+  }
+
+  .mv-btn-accent:hover {
+    background-color: #374623;
+    transform: translateY(-2px);
+  }
+
+  /* Parallax Layer Helper */
+  .parallax-layer {
+    will-change: transform;
+    transform: translateZ(0);
+  }
+}
